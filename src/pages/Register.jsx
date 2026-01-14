@@ -24,7 +24,7 @@ const Register = () => {
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8">
         
         <div className="text-center mb-6"  style={{textAlign:"center"}}>
-          <h2 className="text-3xl font-bold text-gray-900">Create Account</h2>
+          <h2 className="text-3xl font-bold text-gray-900">Create Profile</h2>
           <p className="text-gray-500 mt-1">Join us and start shopping</p>
         </div>
 
